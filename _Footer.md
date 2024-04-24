@@ -1,1 +1,1 @@
-![Untitled](https://github.com/AlbertImKr/rubicon/assets/99056666/430425f9-4fd6-4bf3-92e2-29439a8ebed5)
+![image](https://github.com/AlbertImKr/rubicon/assets/99056666/f38a3f3b-0f88-43bc-8684-421613ca5de4)
